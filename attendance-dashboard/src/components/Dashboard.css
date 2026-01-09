@@ -1,0 +1,12 @@
+body{background:pink;font-family:Arial,sans-serif;}
+.dashboard{width:90%;max-width:900px;margin:30px auto;}
+h1{text-align:center;margin-bottom:20px;}
+.cards{display:flex;justify-content:space-between;margin-bottom:20px;}
+.card{background:#667eea;color:white;padding:15px;border-radius:10px;width:30%;text-align:center;font-weight:bold;}
+.form{display:flex;gap:10px;margin-bottom:20px;}
+.form input{padding:8px;flex:1;}
+.form button{background:#667eea;color:white;border:none;padding:8px 15px;border-radius:6px;cursor:pointer;}
+table{width:100%;border-collapse:collapse;background:white;}
+th,td{padding:10px;border:1px solid #ddd;text-align:center;}
+.pass{background:#c6f6d5;}
+.fail{background:#fed7d7;}
